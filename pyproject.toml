@@ -1,0 +1,20 @@
+[project]
+name = "obscura-benchmark"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Viraj S", email = "viraj.shah1503@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.54.0",
+    "websockets>=16.0",
+]
+
+[tool.uv]
+package = false
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"

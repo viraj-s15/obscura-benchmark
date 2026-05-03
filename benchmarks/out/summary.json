@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-05-03T15:39:50.820577+00:00",
+  "config": {
+    "iterations": 1,
+    "urls": [
+      "https://example.com/"
+    ],
+    "modes": [
+      "warm"
+    ],
+    "engines": [
+      "playwright",
+      "obscura"
+    ],
+    "headless": true,
+    "obscura_endpoint": null,
+    "obscura_port": 9222
+  },
+  "totals": {
+    "runs": 2,
+    "successes": 1,
+    "failures": 1
+  },
+  "groups": [
+    {
+      "engine": "obscura",
+      "mode": "warm",
+      "url": "https://example.com/",
+      "runs": 1,
+      "successes": 0,
+      "failures": 1,
+      "success_rate": 0.0,
+      "metrics": {
+        "startup_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "nav_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "domcontentloaded_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "load_event_end_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "screenshot_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        },
+        "total_ms": {
+          "mean": null,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "engine": "playwright",
+      "mode": "warm",
+      "url": "https://example.com/",
+      "runs": 1,
+      "successes": 1,
+      "failures": 0,
+      "success_rate": 1.0,
+      "metrics": {
+        "startup_ms": {
+          "mean": 51.831,
+          "median": 51.831,
+          "p95": 51.831
+        },
+        "nav_ms": {
+          "mean": 280.166,
+          "median": 280.166,
+          "p95": 280.166
+        },
+        "domcontentloaded_ms": {
+          "mean": 277.5,
+          "median": 277.5,
+          "p95": 277.5
+        },
+        "load_event_end_ms": {
+          "mean": 277.7,
+          "median": 277.7,
+          "p95": 277.7
+        },
+        "screenshot_ms": {
+          "mean": 780.465,
+          "median": 780.465,
+          "p95": 780.465
+        },
+        "total_ms": {
+          "mean": 1096.45,
+          "median": 1096.45,
+          "p95": 1096.45
+        }
+      }
+    }
+  ]
+}

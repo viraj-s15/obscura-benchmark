@@ -1,0 +1,3 @@
+engine,mode,url,iteration,startup_ms,shared_startup_ms,nav_ms,domcontentloaded_ms,load_event_end_ms,screenshot_ms,total_ms,success,error,screenshot_path
+playwright,warm,https://example.com/,1,51.831,51.831,280.166,277.5,277.7,780.465,1096.45,True,,benchmarks/out/screenshots/playwright/playwright_warm_iter01_example.com_root.png
+obscura,warm,https://example.com/,1,12.757,12.757,42.204,0.0,0.0,,98.684,False,Error('Page.screenshot: Protocol error (Page.getLayoutMetrics): Unknown Page method: getLayoutMetrics\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n'),

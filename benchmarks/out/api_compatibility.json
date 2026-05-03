@@ -1,0 +1,152 @@
+{
+  "generated_at": "2026-05-03T15:40:06.530526+00:00",
+  "url": "https://example.com/",
+  "results": [
+    {
+      "engine": "playwright",
+      "api": "page.goto",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.title",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.content",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.evaluate",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.locator().text_content",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.screenshot",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "cdp.Page.getLayoutMetrics",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "context.storage_state",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.reload",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "playwright",
+      "api": "page.pdf",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "obscura",
+      "api": "page.goto",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "obscura",
+      "api": "page.title",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "obscura",
+      "api": "page.content",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "obscura",
+      "api": "page.evaluate",
+      "success": true,
+      "error": ""
+    },
+    {
+      "engine": "obscura",
+      "api": "page.locator().text_content",
+      "success": false,
+      "error": "TimeoutError('Locator.text_content: Timeout 15000ms exceeded.\\nCall log:\\n  - waiting for locator(\"h1\").first\\n')"
+    },
+    {
+      "engine": "obscura",
+      "api": "page.screenshot",
+      "success": false,
+      "error": "Error('Page.screenshot: Protocol error (Page.getLayoutMetrics): Unknown Page method: getLayoutMetrics\\nCall log:\\n  - taking page screenshot\\n  - waiting for fonts to load...\\n  - fonts loaded\\n')"
+    },
+    {
+      "engine": "obscura",
+      "api": "cdp.Page.getLayoutMetrics",
+      "success": false,
+      "error": "Error('BrowserContext.new_cdp_session: Protocol error (Target.attachToBrowserTarget): Unknown Target method: attachToBrowserTarget')"
+    },
+    {
+      "engine": "obscura",
+      "api": "context.storage_state",
+      "success": false,
+      "error": "Error('BrowserContext.storage_state: origins[0].localStorage[0].value: expected string, got object')"
+    },
+    {
+      "engine": "obscura",
+      "api": "page.reload",
+      "success": false,
+      "error": "Error('Page.reload: Protocol error (Page.reload): Unknown Page method: reload\\nCall log:\\n  - waiting for navigation until \"load\"\\n')"
+    },
+    {
+      "engine": "obscura",
+      "api": "page.pdf",
+      "success": false,
+      "error": "Error('Page.pdf: Protocol error (Page.printToPDF): Unknown Page method: printToPDF')"
+    }
+  ],
+  "incompatible_apis_where_playwright_passes": [
+    {
+      "api": "page.locator().text_content",
+      "obscura_error": "TimeoutError('Locator.text_content: Timeout 15000ms exceeded.\\nCall log:\\n  - waiting for locator(\"h1\").first\\n')"
+    },
+    {
+      "api": "page.screenshot",
+      "obscura_error": "Error('Page.screenshot: Protocol error (Page.getLayoutMetrics): Unknown Page method: getLayoutMetrics\\nCall log:\\n  - taking page screenshot\\n  - waiting for fonts to load...\\n  - fonts loaded\\n')"
+    },
+    {
+      "api": "cdp.Page.getLayoutMetrics",
+      "obscura_error": "Error('BrowserContext.new_cdp_session: Protocol error (Target.attachToBrowserTarget): Unknown Target method: attachToBrowserTarget')"
+    },
+    {
+      "api": "context.storage_state",
+      "obscura_error": "Error('BrowserContext.storage_state: origins[0].localStorage[0].value: expected string, got object')"
+    },
+    {
+      "api": "page.reload",
+      "obscura_error": "Error('Page.reload: Protocol error (Page.reload): Unknown Page method: reload\\nCall log:\\n  - waiting for navigation until \"load\"\\n')"
+    },
+    {
+      "api": "page.pdf",
+      "obscura_error": "Error('Page.pdf: Protocol error (Page.printToPDF): Unknown Page method: printToPDF')"
+    }
+  ]
+}
